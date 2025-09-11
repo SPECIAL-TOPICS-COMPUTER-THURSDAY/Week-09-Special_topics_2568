@@ -1,0 +1,79 @@
+# ESP-IDF build artifacts
+build/
+*/build/
+sdkconfig.old
+sdkconfig.backup
+
+# Dependencies and managed components
+managed_components/
+dependencies.lock
+
+# IDE and editor files
+.vscode/
+*.code-workspace
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Flash download tools
+flasher_args.json
+flash_project_args
+flash_app_args
+flash_bootloader_args
+flash_partition_table_args
+
+# Certificate and key files (be careful with these)
+*.key
+*.crt
+*.pem
+
+# Custom user configuration
+user_config.h
+my_config.h
+
+# Test artifacts
+test_results/
+coverage/
+
+# Documentation builds
+docs/_build/
+docs/doxygen-warning-log.txt
+
+# Espressif tools
+.espressif/
+
+# Local environment
+.env
+.env.local
