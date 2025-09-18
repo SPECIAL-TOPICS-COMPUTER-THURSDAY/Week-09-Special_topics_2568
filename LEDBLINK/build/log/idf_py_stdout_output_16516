@@ -1,0 +1,240 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\Adil\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p COM5 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\A.Koson\Week-09-Special_topics_2568\LEDBLINK\build\LEDBLINK.elf D:\A.Koson\Week-09-Special_topics_2568\LEDBLINK\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\Adil\esp\v5.5.1\esp-idf\tools\idf.py'
+de       : DIO
+I (41�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Sep 18 2025 14:40:41[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=09cd8h ( 40152) map[0m
+[0;32mI (102) esp_image: segment 1: paddr=00019d00 vaddr=3ffb0000 size=023f8h (  9208) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=0001c100 vaddr=40080000 size=03f18h ( 16152) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=13ad0h ( 80592) map[0m
+[0;32mI (141) esp_image: segment 4: paddr=00033af8 vaddr=40083f18 size=09098h ( 37016) load[0m
+[0;32mI (155) esp_image: segment 5: paddr=0003cb98 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (162) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (162) boot: Disabling RNG early entropy source...[0m
+[0;32mI (173) cpu_start: Multicore app[0m
+[0;32mI (182) cpu_start: Pro cpu start user code[0m
+[0;32mI (182) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (182) app_init: Application information:[0m
+[0;32mI (182) app_init: Project name:     LEDBLINK[0m
+[0;32mI (186) app_init: App version:      8043947-dirty[0m
+[0;32mI (190) app_init: Compile time:     Sep 18 2025 14:39:53[0m
+[0;32mI (196) app_init: ELF file SHA256:  36e51251d...[0m
+[0;32mI (200) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (204) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (208) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (211) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (216) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (222) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (227) heap_init: At 3FFB2CC0 len 0002D340 (180 KiB): DRAM[0m
+[0;32mI (232) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (237) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (243) heap_init: At 4008CFB0 len 00013050 (76 KiB): IRAM[0m
+[0;32mI (250) spi_flash: detected chip: generic[0m
+[0;32mI (252) spi_flash: flash io: dio[0m
+[0;33mW (255) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (268) main_task: Started on CPU0[0m
+[0;32mI (278) main_task: Calling app_main()[0m
+[0;32mI (278) LED: LED is ON[0m
+[0;32mI (1278) LED: LED is OFF[0m
+[0;32mI (2278) LED: LED is ON[0m
+[0;32mI (3278) LED: LED is OFF[0m
+[0;32mI (4278) LED: LED is ON[0m
+[0;32mI (5278) LED: LED is OFF[0m
+[0;32mI (6278) LED: LED is ON[0m
+[0;32mI (7278) LED: LED is OFF[0m
+[0;32mI (8278) LED: LED is ON[0m
+[0;32mI (9278) LED: LED is OFF[0m
+[0;32mI (10278) LED: LED is ON[0m
+[0;32mI (11278) LED: LED is OFF[0m
+[0;32mI (12278) LED: LED is ON[0m
+[0;32mI (13278) LED: LED is OFF[0m
+[0;32mI (14278) LED: LED is ON[0m
+[0;32mI (15278) LED: LED is OFF[0m
+[0;32mI (16278) LED: LED is ON[0m
+[0;32mI (17278) LED: LED is OFF[0m
+[0;32mI (18278) LED: LED is ON[0m
+[0;32mI (19278) LED: LED is OFF[0m
+[0;32mI (20278) LED: LED is ON[0m
+[0;32mI (21278) LED: LED is OFF[0m
+[0;32mI (22278) LED: LED is ON[0m
+[0;32mI (23278) LED: LED is OFF[0m
+[0;32mI (24278) LED: LED is ON[0m
+[0;32mI (25278) LED: LED is OFF[0m
+[0;32mI (26278) LED: LED is ON[0m
+[0;32mI (27278) LED: LED is OFF[0m
+[0;32mI (28278) LED: LED is ON[0m
+[0;32mI (29278) LED: LED is OFF[0m
+[0;32mI (30278) LED: LED is ON[0m
+[0;32mI (31278) LED: LED is OFF[0m
+[0;32mI (32278) LED: LED is ON[0m
+[0;32mI (33278) LED: LED is OFF[0m
+[0;32mI (34278) LED: LED is ON[0m
+[0;32mI (35278) LED: LED is OFF[0m
+[0;32mI (36278) LED: LED is ON[0m
+[0;32mI (37278) LED: LED is OFF[0m
+[0;32mI (38278) LED: LED is ON[0m
+[0;32mI (39278) LED: LED is OFF[0m
+[0;32mI (40278) LED: LED is ON[0m
+[0;32mI (41278) LED: LED is OFF[0m
+[0;32mI (42278) LED: LED is ON[0m
+[0;32mI (43278) LED: LED is OFF[0m
+[0;32mI (44278) LED: LED is ON[0m
+[0;32mI (45278) LED: LED is OFF[0m
+[0;32mI (46278) LED: LED is ON[0m
+[0;32mI (47278) LED: LED is OFF[0m
+[0;32mI (48278) LED: LED is ON[0m
+[0;32mI (49278) LED: LED is OFF[0m
+[0;32mI (50278) LED: LED is ON[0m
+[0;32mI (51278) LED: LED is OFF[0m
+[0;32mI (52278) LED: LED is ON[0m
+[0;32mI (53278) LED: LED is OFF[0m
+[0;32mI (54278) LED: LED is ON[0m
+[0;32mI (55278) LED: LED is OFF[0m
+[0;32mI (56278) LED: LED is ON[0m
+[0;32mI (57278) LED: LED is OFF[0m
+[0;32mI (58278) LED: LED is ON[0m
+[0;32mI (59278) LED: LED is OFF[0m
+[0;32mI (60278) LED: LED is ON[0m
+[0;32mI (61278) LED: LED is OFF[0m
+[0;32mI (62278) LED: LED is ON[0m
+[0;32mI (63278) LED: LED is OFF[0m
+[0;32mI (64278) LED: LED is ON[0m
+[0;32mI (65278) LED: LED is OFF[0m
+[0;32mI (66278) LED: LED is ON[0m
+[0;32mI (67278) LED: LED is OFF[0m
+[0;32mI (68278) LED: LED is ON[0m
+[0;32mI (69278) LED: LED is OFF[0m
+[0;32mI (70278) LED: LED is ON[0m
+[0;32mI (71278) LED: LED is OFF[0m
+[0;32mI (72278) LED: LED is ON[0m
+[0;32mI (73278) LED: LED is OFF[0m
+[0;32mI (74278) LED: LED is ON[0m
+[0;32mI (75278) LED: LED is OFF[0m
+[0;32mI (76278) LED: LED is ON[0m
+[0;32mI (77278) LED: LED is OFF[0m
+[0;32mI (78278) LED: LED is ON[0m
+[0;32mI (79278) LED: LED is OFF[0m
+[0;32mI (80278) LED: LED is ON[0m
+[0;32mI (81278) LED: LED is OFF[0m
+[0;32mI (82278) LED: LED is ON[0m
+[0;32mI (83278) LED: LED is OFF[0m
+[0;32mI (84278) LED: LED is ON[0m
+[0;32mI (85278) LED: LED is OFF[0m
+[0;32mI (86278) LED: LED is ON[0m
+[0;32mI (87278) LED: LED is OFF[0m
+[0;32mI (88278) LED: LED is ON[0m
+[0;32mI (89278) LED: LED is OFF[0m
+[0;32mI (90278) LED: LED is ON[0m
+[0;32mI (91278) LED: LED is OFF[0m
+[0;32mI (92278) LED: LED is ON[0m
+[0;32mI (93278) LED: LED is OFF[0m
+[0;32mI (94278) LED: LED is ON[0m
+[0;32mI (95278) LED: LED is OFF[0m
+[0;32mI (96278) LED: LED is ON[0m
+[0;32mI (97278) LED: LED is OFF[0m
+[0;32mI (98278) LED: LED is ON[0m
+[0;32mI (99278) LED: LED is OFF[0m
+[0;32mI (100278) LED: LED is ON[0m
+[0;32mI (101278) LED: LED is OFF[0m
+[0;32mI (102278) LED: LED is ON[0m
+[0;32mI (103278) LED: LED is OFF[0m
+[0;32mI (104278) LED: LED is ON[0m
+[0;32mI (105278) LED: LED is OFF[0m
+[0;32mI (106278) LED: LED is ON[0m
+[0;32mI (107278) LED: LED is OFF[0m
+[0;32mI (108278) LED: LED is ON[0m
+[0;32mI (109278) LED: LED is OFF[0m
+[0;32mI (110278) LED: LED is ON[0m
+[0;32mI (111278) LED: LED is OFF[0m
+[0;32mI (112278) LED: LED is ON[0m
+[0;32mI (113278) LED: LED is OFF[0m
+[0;32mI (114278) LED: LED is ON[0m
+[0;32mI (115278) LED: LED is OFF[0m
+[0;32mI (116278) LED: LED is ON[0m
+[0;32mI (117278) LED: LED is OFF[0m
+[0;32mI (118278) LED: LED is ON[0m
+[0;32mI (119278) LED: LED is OFF[0m
+[0;32mI (120278) LED: LED is ON[0m
+[0;32mI (121278) LED: LED is OFF[0m
+[0;32mI (122278) LED: LED is ON[0m
+[0;32mI (123278) LED: LED is OFF[0m
+[0;32mI (124278) LED: LED is ON[0m
+[0;32mI (125278) LED: LED is OFF[0m
+[0;32mI (126278) LED: LED is ON[0m
+[0;32mI (127278) LED: LED is OFF[0m
+[0;32mI (128278) LED: LED is ON[0m
+[0;32mI (129278) LED: LED is OFF[0m
+[0;32mI (130278) LED: LED is ON[0m
+[0;32mI (131278) LED: LED is OFF[0m
+[0;32mI (132278) LED: LED is ON[0m
+[0;32mI (133278) LED: LED is OFF[0m
+[0;32mI (134278) LED: LED is ON[0m
+[0;32mI (135278) LED: LED is OFF[0m
+[0;32mI (136278) LED: LED is ON[0m
+[0;32mI (137278) LED: LED is OFF[0m
+[0;32mI (138278) LED: LED is ON[0m
+[0;32mI (139278) LED: LED is OFF[0m
+[0;32mI (140278) LED: LED is ON[0m
+[0;32mI (141278) LED: LED is OFF[0m
+[0;32mI (142278) LED: LED is ON[0m
+[0;32mI (143278) LED: LED is OFF[0m
+[0;32mI (144278) LED: LED is ON[0m
+[0;32mI (145278) LED: LED is OFF[0m
+[0;32mI (146278) LED: LED is ON[0m
+[0;32mI (147278) LED: LED is OFF[0m
+[0;32mI (148278) LED: LED is ON[0m
+[0;32mI (149278) LED: LED is OFF[0m
+[0;32mI (150278) LED: LED is ON[0m
+[0;32mI (151278) LED: LED is OFF[0m
+[0;32mI (152278) LED: LED is ON[0m
+[0;32mI (153278) LED: LED is OFF[0m
+[0;32mI (154278) LED: LED is ON[0m
+[0;32mI (155278) LED: LED is OFF[0m
+[0;32mI (156278) LED: LED is ON[0m
+[0;32mI (157278) LED: LED is OFF[0m
+[0;32mI (158278) LED: LED is ON[0m
+[0;32mI (159278) LED: LED is OFF[0m
+[0;32mI (160278) LED: LED is ON[0m
+[0;32mI (161278) LED: LED is OFF[0m
+[0;32mI (162278) LED: LED is ON[0m
+[0;32mI (163278) LED: LED is OFF[0m
+[0;32mI (164278) LED: LED is ON[0m
+[0;32mI (165278) LED: LED is OFF[0m
+[0;32mI (166278) LED: LED is ON[0m
+[0;32mI (167278) LED: LED is OFF[0m
+[0;32mI (168278) LED: LED is ON[0m
+[0;32mI (169278) LED: LED is OFF[0m
+[0;32mI (170278) LED: LED is ON[0m
+[0;32mI (171278) LED: LED is OFF[0m
+[0;32mI (172278) LED: LED is ON[0m
+[0;32mI (173278) LED: LED is OFF[0m
+[0;32mI (174278) LED: LED is ON[0m
+[0;32mI (175278) LED: LED is OFF[0m
+[0;32mI (176278) LED: LED is ON[0m
+[0;32mI (177278) LED: LED is OFF[0m
+[0;32mI (178278) LED: LED is ON[0m
+[0;32mI (179278) LED: LED is OFF[0m
+[0;32mI (180278) LED: LED is ON[0m
+[0;32mI (181278) LED: LED is OFF[0m
