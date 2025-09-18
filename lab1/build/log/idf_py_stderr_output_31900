@@ -1,0 +1,33 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=1 C:\Users\ASUS\OneDrive\Desktop\อ โกนิว\Week-09-Special_topics_2568-1\lab1
+Traceback (most recent call last):
+  File "C:\Users\ASUS\esp-idf\v5.5.1\esp-idf\tools\kconfig_new\prepare_kconfig_files.py", line 102, in <module>
+    main()
+  File "C:\Users\ASUS\esp-idf\v5.5.1\esp-idf\tools\kconfig_new\prepare_kconfig_files.py", line 94, in main
+    env.update(json.load(args.env_file))
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json\__init__.py", line 293, in load
+  File "encodings\cp874.py", line 23, in decode
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x82 in position 8444: character maps to <undefined>
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Espressif\python_env\idf5.5_py3.11_env\Lib\site-packages\kconfgen\__main__.py", line 18, in <module>
+    main()
+  File "C:\Espressif\python_env\idf5.5_py3.11_env\Lib\site-packages\kconfgen\core.py", line 714, in main
+    env = json.load(args.env_file)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json\__init__.py", line 293, in load
+  File "encodings\cp874.py", line 23, in decode
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x82 in position 8444: character maps to <undefined>
+CMake Error at C:/Users/ASUS/esp-idf/v5.5.1/esp-idf/tools/cmake/kconfig.cmake:237 (message):
+  Failed to run kconfgen
+  (C:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;-m;kconfgen;--list-separator=semicolon;--kconfig;C:/Users/ASUS/esp-idf/v5.5.1/esp-idf/Kconfig;--sdkconfig-rename;C:/Users/ASUS/esp-idf/v5.5.1/esp-idf/sdkconfig.rename;--config;C:/Users/ASUS/OneDrive/Desktop/อ
+  โกนิว/Week-09-Special_topics_2568-1/lab1/sdkconfig;--env;IDF_MINIMAL_BUILD=n;--env-file;C:/Users/ASUS/OneDrive/Desktop/อ
+  โกนิว/Week-09-Special_topics_2568-1/lab1/build/config.env).
+  Error 1
+Call Stack (most recent call first):
+  C:/Users/ASUS/esp-idf/v5.5.1/esp-idf/tools/cmake/build.cmake:704 (__kconfig_generate_config)
+  C:/Users/ASUS/esp-idf/v5.5.1/esp-idf/tools/cmake/project.cmake:740 (idf_build_process)
+  CMakeLists.txt:6 (project)
+
+
